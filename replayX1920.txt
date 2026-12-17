@@ -1,0 +1,2 @@
+p 1920 shift 120 stab rank 5758
+roots 773420 nodes 178552939 cuts 2614220529 omissions 41773477 closures 2160
